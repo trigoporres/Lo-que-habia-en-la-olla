@@ -81,6 +81,8 @@ if (series) {
 
       <div class="flex flex-wrap items-center gap-4 border-t border-b border-[#D8D0C0] py-4">
         <div class="flex items-center gap-3 font-sans text-sm text-[#7A736A]">
+          <span>{author}</span>
+          <span aria-hidden="true">·</span>
           <time datetime={pubDate.toISOString()}>
             {formattedPubDate}
           </time>

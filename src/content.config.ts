@@ -15,7 +15,7 @@ const articles = defineCollection({
     description: z.string(),
     pubDate: z.coerce.date(),
     updatedDate: z.coerce.date().optional(),
-    author: z.string().default('La redacción'),
+    author: z.string().default('Santiago Trigo'),
     tags: z.array(z.string()).default([]),
     series: seriesSchema.optional(),
     draft: z.boolean().default(false),
